@@ -1,0 +1,14 @@
+[user]
+	name = anaalfzurbano
+	email = alferezurbanoanaisabel@gmail.com
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+[core]
+	editor = nano
+[alias]
+	st = status -sb
+	lg = log --oneline --graph --decorate --all
+	co = checkout
+	br = branch
